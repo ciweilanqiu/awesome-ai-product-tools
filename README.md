@@ -71,4 +71,5 @@ Suggest a tool or fix a link by opening an issue or pull request, with the probl
 
 ## Licence
 
-The [LICENSE](LICENSE) file contains MIT License text, copyright Ronee Medhi. GitHub currently reports the licence as NOASSERTION, so read the file itself for the exact wording.
+
+MIT. See [LICENSE](LICENSE).
