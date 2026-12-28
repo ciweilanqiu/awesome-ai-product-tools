@@ -1,8 +1,26 @@
-# Awesome AI Product Tools by Ronee Medhi
+# Awesome AI Product Tools
 
-Free, live tools for product managers, founders and builders. Built in public, no sign up needed to try the samples.
+> A curated list of free, live tools for product work, each one a working demo you can open today.
 
-I am Ronee Medhi, Head of Product and AI Product Leader with 13+ years scaling SaaS and FinTech to 10M+ MAUs. Nottingham MBA. Portfolio: https://productbyronee.me
+Product advice is easy to find and hard to use. This list collects small tools that already run in the browser, so you can try the idea in a minute instead of reading about it for an hour.
+
+🚀 **Live Interactive Demo:** [Launch App](https://awesometools.productbyronee.me)
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
+
+![Awesome AI Product Tools showcase page with cards for AgentDesk, AI Product Audit Scorecard, AI Feature ROI Calculator, PM Interview Prep Studio, Product Roadmap Prioritiser and Housie Host, each with a Live product link](docs/preview-desktop.jpg)
+
+## Who it is for
+
+Product managers, founders and builders who want a quick, hands-on starting point for agent workflows, AI readiness, feature economics, interview practice or roadmap decisions.
+
+## What is in the list
+
+- **AgentDesk:** plan and track AI agent work, with approval points before anything sends.
+- **AI Product Audit Scorecard:** score AI readiness, strategy, data, delivery and commercial impact.
+- **AI Feature ROI Calculator:** estimate cost, time saved, revenue impact and payback for an AI feature.
+- **PM Interview Prep Studio:** role based questions, a STAR story builder and answer scoring.
+- **Product Roadmap Prioritiser:** rank initiatives by impact, confidence, effort and strategic fit.
+- **Everyday tools too:** Housie Host for Tambola games, Leave Maximiser India for long weekends, plus property, invitation, resume and trip tools in the full list below.
 
 ## Start here
 
@@ -24,18 +42,33 @@ I am Ronee Medhi, Head of Product and AI Product Leader with 13+ years scaling S
 - ResumeMatch, check a resume against a job description: https://ats.productbyronee.me
 - TripBudget, plan a trip budget in minutes: https://trip.productbyronee.me
 
-## Why this exists
+## What to try first
 
-Most product advice stays in slides. These are working tools you can open, use and share today. New free tools are added regularly.
+1. Open the showcase and pick the tool closest to a decision you have this week.
+2. Run it with your own numbers or wording, not the sample, and see if the output changes your mind.
+3. If a tool saved you time, star this repo and share it with one product friend.
 
-## Star and share
+## Status
 
-If a tool saved you time, star this repo and share it with one product friend. That is how this collection grows.
+Free list, no sign up needed to try the samples. Each linked tool states its own status on its page. Suggestions are welcome, with no paid placements.
 
-## Suggest a tool
+## Run locally
 
-Open an issue with the problem, who has it, and what a good 60 second result would look like. No spam, no paid placements.
+The showcase is a single static page, with no package.json and no build step.
+
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+## Tech stack
+
+Static HTML, CSS and vanilla JavaScript in `index.html`. The list itself lives in this README.
+
+## Contributing
+
+Suggest a tool or fix a link by opening an issue or pull request, with the problem, who has it, and what a good 60 second result would look like. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first. No spam, no paid placements, no secrets or personal information.
 
 ## Licence
 
-MIT. See LICENSE.
+The [LICENSE](LICENSE) file contains MIT License text, copyright Ronee Medhi. GitHub currently reports the licence as NOASSERTION, so read the file itself for the exact wording.
