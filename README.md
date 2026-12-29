@@ -7,9 +7,9 @@ Product advice is easy to find and hard to use. This list collects small tools t
 🚀 **Live Interactive Demo:** [Launch App](https://awesometools.productbyronee.me)
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-![Awesome AI Product Tools showcase page with cards for AgentDesk, AI Product Audit Scorecard, AI Feature ROI Calculator, PM Interview Prep Studio, Product Roadmap Prioritiser and Housie Host, each with a Live product link](docs/preview-desktop.jpg)
+![Showcase page titled 'Awesome AI Product Tools' with live-product cards for AgentDesk, AI Product Audit Scorecard, AI Feature ROI Calculator, PM Interview Prep Studio, Product Roadmap Prioritiser and Housie Host.](docs/preview-desktop.jpg)
 
-![Phone preview](docs/preview-phone.jpg)
+![Phone view of the 'Awesome AI Product Tools' page: heading 'Awesome AI Product Tools' above stacked cards for AgentDesk, AI Product Audit Scorecard and AI Feature ROI Calculator, each with a Live product link.](docs/preview-phone.jpg)
 
 ## Who it is for
 
