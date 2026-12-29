@@ -9,6 +9,8 @@ Product advice is easy to find and hard to use. This list collects small tools t
 
 ![Awesome AI Product Tools showcase page with cards for AgentDesk, AI Product Audit Scorecard, AI Feature ROI Calculator, PM Interview Prep Studio, Product Roadmap Prioritiser and Housie Host, each with a Live product link](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Who it is for
 
 Product managers, founders and builders who want a quick, hands-on starting point for agent workflows, AI readiness, feature economics, interview practice or roadmap decisions.
