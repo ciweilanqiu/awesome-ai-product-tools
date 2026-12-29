@@ -67,6 +67,12 @@ python3 -m http.server 8000
 
 Static HTML, CSS and vanilla JavaScript in `index.html`. The list itself lives in this README.
 
+## Contribution criteria
+
+Suggestions are welcome when the tool is live, free to try without a card, useful in under 60 seconds, and clear about what happens to user data. Please include the problem, who has it, the live URL, pricing or free-tier limits, and what a good first result looks like.
+
+No paid placements, affiliate links, copied descriptions, private data, or tools that require a card for the basic demo. Listing is editorial, not guaranteed, and links may be removed if they break or change terms.
+
 ## Contributing
 
 Suggest a tool or fix a link by opening an issue or pull request, with the problem, who has it, and what a good 60 second result would look like. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first. No spam, no paid placements, no secrets or personal information.
